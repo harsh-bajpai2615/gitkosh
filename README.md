@@ -262,3 +262,7 @@ release.sh      build + publish a release       CHANGELOG.md   release notes sou
 ## License
 
 [MIT](LICENSE) © Harsh Bajpai
+
+---
+
+A [personal project](https://ramyaventures.in/projects/gitkosh) of [Harsh Bajpai](https://ramyaventures.in/people/harsh), co-founder of [Ramya Ventures Private Limited](https://ramyaventures.in).
